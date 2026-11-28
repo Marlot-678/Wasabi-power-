@@ -1,0 +1,242 @@
+[
+    {
+        "id": 1,
+        "fecha": "2026-11-27 17:23:57",
+        "opcion": "2",
+        "funcion": "y = 1.0x² + 3.0x + 4.0",
+        "modo": "X → Y",
+        "coeficientes": {
+            "a": 1.0,
+            "b": 3.0,
+            "c": 4.0
+        },
+        "puntos": [
+            {
+                "x": 1.0,
+                "y": 8.0
+            },
+            {
+                "x": 2.0,
+                "y": 14.0
+            },
+            {
+                "x": 3.0,
+                "y": 22.0
+            },
+            {
+                "x": 4.0,
+                "y": 32.0
+            },
+            {
+                "x": 5.0,
+                "y": 44.0
+            }
+        ],
+        "procedimiento": [
+            "============================================================",
+            "      PROCEDIMIENTO DE RESOLUCIÓN DEL PROBLEMA",
+            "============================================================",
+            "\nPASO 1: Definición de la función (Cuadrática)",
+            "  • Fórmula general: y = a·x² + b·x + c",
+            "  • Función sustituida: y = 1.0x² + 3.0x + 4.0",
+            "\nPASO 2: Evaluación y verificación de la fórmula",
+            "  • Método: Sustitución directa de X en la función.",
+            "  [Dato 1] X = 1.0 → y = (1.0)(1.0)² + (3.0)(1.0) + (4.0) = 8.0",
+            "     ✓ Verificado: (1.0, 8.0)",
+            "  [Dato 2] X = 2.0 → y = (1.0)(2.0)² + (3.0)(2.0) + (4.0) = 14.0",
+            "     ✓ Verificado: (2.0, 14.0)",
+            "  [Dato 3] X = 3.0 → y = (1.0)(3.0)² + (3.0)(3.0) + (4.0) = 22.0",
+            "     ✓ Verificado: (3.0, 22.0)",
+            "  [Dato 4] X = 4.0 → y = (1.0)(4.0)² + (3.0)(4.0) + (4.0) = 32.0",
+            "     ✓ Verificado: (4.0, 32.0)",
+            "  [Dato 5] X = 5.0 → y = (1.0)(5.0)² + (3.0)(5.0) + (4.0) = 44.0",
+            "     ✓ Verificado: (5.0, 44.0)",
+            "\nPASO 3: Tabulación final ordenada (de menor a mayor en X)",
+            "  • P1: X = 1.0  |  Y = 8.0",
+            "  • P2: X = 2.0  |  Y = 14.0",
+            "  • P3: X = 3.0  |  Y = 22.0",
+            "  • P4: X = 4.0  |  Y = 32.0",
+            "  • P5: X = 5.0  |  Y = 44.0"
+        ]
+    },
+    {
+        "id": 2,
+        "fecha": "2026-11-27 17:37:00",
+        "opcion": "1",
+        "funcion": "y = 2.0x + 7.0",
+        "modo": "X → Y",
+        "coeficientes": {
+            "m": 2.0,
+            "b": 7.0
+        },
+        "puntos": [
+            {
+                "x": 1.0,
+                "y": 9.0
+            },
+            {
+                "x": 2.0,
+                "y": 11.0
+            },
+            {
+                "x": 3.0,
+                "y": 13.0
+            },
+            {
+                "x": 4.0,
+                "y": 15.0
+            },
+            {
+                "x": 5.0,
+                "y": 17.0
+            }
+        ],
+        "procedimiento": [
+            "============================================================",
+            "      PROCEDIMIENTO DE RESOLUCIÓN DEL PROBLEMA",
+            "============================================================",
+            "\nPASO 1: Definición de la función (Lineal)",
+            "  • Fórmula general: y = m·x + b",
+            "  • Función sustituida: y = 2.0x + 7.0",
+            "\nPASO 2: Evaluación y verificación de la fórmula",
+            "  • Método: Sustitución directa de X en la función.",
+            "  [Dato 1] X = 1.0 → y = (2.0)(1.0) + (7.0) = 9.0",
+            "     ✓ Verificado: (1.0, 9.0)",
+            "  [Dato 2] X = 2.0 → y = (2.0)(2.0) + (7.0) = 11.0",
+            "     ✓ Verificado: (2.0, 11.0)",
+            "  [Dato 3] X = 3.0 → y = (2.0)(3.0) + (7.0) = 13.0",
+            "     ✓ Verificado: (3.0, 13.0)",
+            "  [Dato 4] X = 4.0 → y = (2.0)(4.0) + (7.0) = 15.0",
+            "     ✓ Verificado: (4.0, 15.0)",
+            "  [Dato 5] X = 5.0 → y = (2.0)(5.0) + (7.0) = 17.0",
+            "     ✓ Verificado: (5.0, 17.0)",
+            "\nPASO 3: Tabulación final ordenada (de menor a mayor en X)",
+            "  • P1: X = 1.0  |  Y = 9.0",
+            "  • P2: X = 2.0  |  Y = 11.0",
+            "  • P3: X = 3.0  |  Y = 13.0",
+            "  • P4: X = 4.0  |  Y = 15.0",
+            "  • P5: X = 5.0  |  Y = 17.0"
+        ]
+    },
+    {
+        "id": 3,
+        "fecha": "2026-11-27 17:49:12",
+        "opcion": "3",
+        "funcion": "y = 1.0x³ + 4.0x² + 3.0x + 8.0",
+        "modo": "X → Y",
+        "coeficientes": {
+            "a": 1.0,
+            "b": 4.0,
+            "c": 3.0,
+            "d": 8.0
+        },
+        "puntos": [
+            {
+                "x": 1.0,
+                "y": 16.0
+            },
+            {
+                "x": 2.0,
+                "y": 38.0
+            },
+            {
+                "x": 3.0,
+                "y": 80.0
+            },
+            {
+                "x": 4.0,
+                "y": 148.0
+            },
+            {
+                "x": 5.0,
+                "y": 248.0
+            }
+        ],
+        "procedimiento": [
+            "============================================================",
+            "      PROCEDIMIENTO DE RESOLUCIÓN DEL PROBLEMA",
+            "============================================================",
+            "\nPASO 1: Definición de la función (Cúbica)",
+            "  • Fórmula general: y = a·x³ + b·x² + c·x + d",
+            "  • Función sustituida: y = 1.0x³ + 4.0x² + 3.0x + 8.0",
+            "\nPASO 2: Evaluación y verificación de la fórmula",
+            "  • Método: Sustitución directa de X en la función.",
+            "  [Dato 1] X = 1.0 → y = (1.0)(1.0)³ + (4.0)(1.0)² + (3.0)(1.0) + (8.0) = 16.0",
+            "     ✓ Verificado: (1.0, 16.0)",
+            "  [Dato 2] X = 2.0 → y = (1.0)(2.0)³ + (4.0)(2.0)² + (3.0)(2.0) + (8.0) = 38.0",
+            "     ✓ Verificado: (2.0, 38.0)",
+            "  [Dato 3] X = 3.0 → y = (1.0)(3.0)³ + (4.0)(3.0)² + (3.0)(3.0) + (8.0) = 80.0",
+            "     ✓ Verificado: (3.0, 80.0)",
+            "  [Dato 4] X = 4.0 → y = (1.0)(4.0)³ + (4.0)(4.0)² + (3.0)(4.0) + (8.0) = 148.0",
+            "     ✓ Verificado: (4.0, 148.0)",
+            "  [Dato 5] X = 5.0 → y = (1.0)(5.0)³ + (4.0)(5.0)² + (3.0)(5.0) + (8.0) = 248.0",
+            "     ✓ Verificado: (5.0, 248.0)",
+            "\nPASO 3: Tabulación final ordenada (de menor a mayor en X)",
+            "  • P1: X = 1.0  |  Y = 16.0",
+            "  • P2: X = 2.0  |  Y = 38.0",
+            "  • P3: X = 3.0  |  Y = 80.0",
+            "  • P4: X = 4.0  |  Y = 148.0",
+            "  • P5: X = 5.0  |  Y = 248.0"
+        ]
+    },
+    {
+        "id": 4,
+        "fecha": "2026-11-27 18:02:55",
+        "opcion": "2",
+        "funcion": "y = 3.0x² + 4.0x + 1.0",
+        "modo": "X → Y",
+        "coeficientes": {
+            "a": 3.0,
+            "b": 4.0,
+            "c": 1.0
+        },
+        "puntos": [
+            {
+                "x": 1.0,
+                "y": 8.0
+            },
+            {
+                "x": 2.0,
+                "y": 21.0
+            },
+            {
+                "x": 3.0,
+                "y": 40.0
+            },
+            {
+                "x": 4.0,
+                "y": 65.0
+            },
+            {
+                "x": 5.0,
+                "y": 96.0
+            }
+        ],
+        "procedimiento": [
+            "============================================================",
+            "      PROCEDIMIENTO DE RESOLUCIÓN DEL PROBLEMA",
+            "============================================================",
+            "\nPASO 1: Definición de la función (Cuadrática)",
+            "  • Fórmula general: y = a·x² + b·x + c",
+            "  • Función sustituida: y = 3.0x² + 4.0x + 1.0",
+            "\nPASO 2: Evaluación y verificación de la fórmula",
+            "  • Método: Sustitución directa de X en la función.",
+            "  [Dato 1] X = 1.0 → y = (3.0)(1.0)² + (4.0)(1.0) + (1.0) = 8.0",
+            "     ✓ Verificado: (1.0, 8.0)",
+            "  [Dato 2] X = 2.0 → y = (3.0)(2.0)² + (4.0)(2.0) + (1.0) = 21.0",
+            "     ✓ Verificado: (2.0, 21.0)",
+            "  [Dato 3] X = 3.0 → y = (3.0)(3.0)² + (4.0)(3.0) + (1.0) = 40.0",
+            "     ✓ Verificado: (3.0, 40.0)",
+            "  [Dato 4] X = 4.0 → y = (3.0)(4.0)² + (4.0)(4.0) + (1.0) = 65.0",
+            "     ✓ Verificado: (4.0, 65.0)",
+            "  [Dato 5] X = 5.0 → y = (3.0)(5.0)² + (4.0)(5.0) + (1.0) = 96.0",
+            "     ✓ Verificado: (5.0, 96.0)",
+            "\nPASO 3: Tabulación final ordenada (de menor a mayor en X)",
+            "  • P1: X = 1.0  |  Y = 8.0",
+            "  • P2: X = 2.0  |  Y = 21.0",
+            "  • P3: X = 3.0  |  Y = 40.0",
+            "  • P4: X = 4.0  |  Y = 65.0",
+            "  • P5: X = 5.0  |  Y = 96.0"
+        ]
+    }
+]
